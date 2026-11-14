@@ -39,6 +39,8 @@ safe-outputs:
     max: 1
   add-labels:
     max: 1
+    # v1.2 counts calls separately from labels; never apply both verdicts.
+    max-labels: 1
     allowed: ["agent/fixme", "agent/lgtm"]
   remove-labels:
     max: 2
@@ -62,6 +64,8 @@ jobs:
         with:
           client-id: ${{ vars.GH_AW_APP_CLIENT_ID }}
           private-key: ${{ secrets.GH_AW_APP_PRIVATE_KEY }}
+          repositories: ${{ github.event.repository.name }}
+          permission-pull-requests: write
       - name: Add agent/review-working label
         # PR_NUMBER/REPO must be passed via env: rather than inlined
         # directly into the run: script below (as `${{ github.* }}`): see
@@ -93,6 +97,8 @@ jobs:
         with:
           client-id: ${{ vars.GH_AW_APP_CLIENT_ID }}
           private-key: ${{ secrets.GH_AW_APP_PRIVATE_KEY }}
+          repositories: ${{ github.event.repository.name }}
+          permission-pull-requests: write
       - name: Remove agent/review-working label (best-effort)
         # See the "Add agent/review-working label" step above for why
         # PR_NUMBER/REPO are passed via env: instead of inlined in run:.

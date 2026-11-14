@@ -1,19 +1,24 @@
 {
   "entries": {
+    "actions/create-github-app-token@v3.2.0": {
+      "repo": "actions/create-github-app-token",
+      "version": "v3.2.0",
+      "sha": "bcd2ba49218906704ab6c1aa796996da409d3eb1"
+    },
     "bootc-dev/actions/bootc-ubuntu-setup@main": {
       "repo": "bootc-dev/actions/bootc-ubuntu-setup",
       "version": "main",
-      "sha": "40859f0934be02542d553a24e8384c693e43e4a8"
+      "sha": "a98a2fdc4291c1c9ed2bdfef8c7f7b75d00572ea"
     },
-    "github/gh-aw-actions/setup-cli@v0.89.21": {
+    "github/gh-aw-actions/setup-cli@v1.2.2": {
       "repo": "github/gh-aw-actions/setup-cli",
-      "version": "v0.89.21",
-      "sha": "924af5fdc64061cfbf66fb584c8b07e2ac230c60"
+      "version": "v1.2.2",
+      "sha": "53d0749e19424a918acd82b4d140264ce48f2f14"
     },
-    "github/gh-aw-actions/setup@v0.89.21": {
+    "github/gh-aw-actions/setup@v1.2.2": {
       "repo": "github/gh-aw-actions/setup",
-      "version": "v0.89.21",
-      "sha": "924af5fdc64061cfbf66fb584c8b07e2ac230c60"
+      "version": "v1.2.2",
+      "sha": "53d0749e19424a918acd82b4d140264ce48f2f14"
     }
   },
   "containers": {

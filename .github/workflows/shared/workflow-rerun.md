@@ -48,6 +48,7 @@ safe-outputs:
           with:
             client-id: ${{ vars.GH_AW_APP_CLIENT_ID }}
             private-key: ${{ secrets.GH_AW_APP_PRIVATE_KEY }}
+            repositories: ${{ github.event.repository.name }}
             permission-actions: write
         - name: Validate and rerun monitored workflow
           uses: actions/github-script@v9
