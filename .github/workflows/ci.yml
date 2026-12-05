@@ -104,6 +104,17 @@ jobs:
       - name: Test label installer
         run: node --test tests/install-labels.test.js
 
+  stage-scenario:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Test the ci-triage stage scenario offline
+        run: node --test tests/stage-ci-triage.test.js
+
   history-immutability:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-24.04

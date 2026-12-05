@@ -376,6 +376,12 @@ explicit request — to run deliberately; it is not wired into any Actions trigg
 `./tests/e2e.sh --help` for the full set of flags and the `clean` scenario (no deliberate
 gap, expected to reach `agent/lgtm` on the first review).
 
+**Verifying CI triage in the stage org.** `tests/stage/ci-triage.js` is a scenario for
+the cgwalters-forge-stage playground org: it installs this checkout's `ci-triage.md` in a
+throwaway repository, opens a pull request whose CI fails on purpose, and checks what
+triage does. By default it runs no agent. Tracker's stage scenario runner runs it; its
+header has the details.
+
 ## Adapting to your project
 
 Copy `.github/workflows/{drafter,review,fix}.md` and `merge.yml`. Recompile the Markdown
